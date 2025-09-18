@@ -6,7 +6,7 @@ export default function Home() {
   const [countdown, setCountdown] = useState('Loading...');
 
   useEffect(() => {
-    const eventDate = new Date('July 15, 2025 10:00:00').getTime();
+    const eventDate = new Date('September 22, 2025 10:00:00').getTime();
     const interval = setInterval(() => {
       const now = new Date().getTime();
       const timeLeft = eventDate - now;
